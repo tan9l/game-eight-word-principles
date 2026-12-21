@@ -1,0 +1,6 @@
+interface:
+  display_name: "游戏八字方针与闯三关（史玉柱）"
+  short_description: "用「荣耀、目标、互动、惊喜」八字方针与「印象关、尝试关、无聊关」设计和诊断游戏"
+  default_prompt: "Use $game-eight-word-principles to review or design this game's core loop, onboarding, goals, and retention."
+policy:
+  allow_implicit_invocation: true
